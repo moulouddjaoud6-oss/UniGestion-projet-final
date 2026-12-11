@@ -1,0 +1,10 @@
+// Point d'entrée unique pour importer les services
+export { default as authService } from './authService'
+export { default as roleService } from './roleService'
+export { default as utilisateurService } from './utilisateurService'
+export { default as etudiantService } from './etudiantService'
+export { default as professeurService } from './professeurService'
+export { default as departementService } from './departementService'
+export { default as coursService } from './coursService'
+export { default as inscriptionService } from './inscriptionService'
+export { default as noteService } from './noteService'
